@@ -1,0 +1,20 @@
+{
+  "name": "atividade-andre",
+  "version": "1.0.0",
+  "description": "API de consulta de produtos consumindo a DummyJSON",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
